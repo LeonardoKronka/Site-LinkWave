@@ -1,0 +1,339 @@
+/* Variáveis com a Paleta de Cores e Fontes */
+/* Variáveis atualizadas para suportar os dois modos */
+:root {
+    /* Cores da Marca (Fixas) */
+    --azul-escuro: #1B3D77;
+    --azul-opaco: #93B2E7;
+    --laranja: #FF9D17;
+    --laranja-opaco: #FFCF8E;
+
+    /* Cores de Interface (Mudam no Modo Escuro) */
+    --bg-cor: #ffffff;          /* Fundo da página */
+    --bg-cards: #ffffff;        /* Fundo dos cards e navbar */
+    --texto-principal: #333333; /* Cor do texto normal */
+    --texto-suave: #555555;     /* Texto secundário */
+    --sombra: rgba(0,0,0,0.1);  /* Cor da sombra */
+}
+
+/* Quando o body tiver a classe .dark-mode, essas variáveis mudam de valor */
+body.dark-mode {
+    --bg-cor: #0b1426;          /* Azul quase preto para o fundo */
+    --bg-cards: #16243d;        /* Azul um pouco mais claro para cards */
+    --texto-principal: #f1f1f1; /* Texto quase branco */
+    --texto-suave: #cccccc;     /* Texto cinza claro */
+    --sombra: rgba(0,0,0,0.4);
+}
+
+/* Agora, você deve garantir que as cores do seu site usem essas variáveis */
+body {
+    background-color: var(--bg-cor);
+    color: var(--texto-principal);
+    transition: background 0.3s, color 0.3s; /* Suaviza a troca de cor */
+}
+
+.navbar, .card {
+    background-color: var(--bg-cards);
+    color: var(--texto-principal);
+    box-shadow: 0 4px 15px var(--sombra);
+}
+
+/* Estilo do Botão de Troca */
+.theme-btn {
+    background: none;
+    border: 2px solid var(--laranja);
+    border-radius: 50%;
+    cursor: pointer;
+    padding: 5px 8px;
+    margin-left: 20px;
+    font-size: 1.2rem;
+    transition: all 0.3s ease;
+}
+
+.theme-btn:hover {
+    background-color: var(--laranja-opaco);
+    transform: scale(1.1);
+}
+
+/* Reset Básico */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--fonte-texto);
+    color: #333;
+    line-height: 1.6;
+}
+
+h1, h2, h3 {
+    font-family: var(--fonte-titulo);
+    color: var(--azul-escuro);
+}
+
+/* Navbar */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background-color: #fff;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.logo img {
+    height: 40px;
+    width: auto;
+    object-fit: contain;
+}
+
+.logo h1 {
+    font-size: 28px;
+    margin: 0;
+}
+
+.logo span {
+    color: var(--laranja);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+}
+
+nav a {
+    text-decoration: none;
+    color: var(--azul-escuro);
+    font-weight: 600;
+    transition: color 0.3s ease;
+}
+
+nav a:hover {
+    color: var(--laranja);
+}
+
+/* Hero Section */
+.hero {
+    height: 100vh;
+    background: linear-gradient(135deg, var(--azul-escuro) 0%, var(--azul-opaco) 100%);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    position: relative;
+    padding: 0 20px;
+}
+
+.hero-content {
+    max-width: 800px;
+    color: #fff;
+    z-index: 2;
+    margin-top: -50px;
+}
+
+.hero-content h2 {
+    color: #fff;
+    font-size: 3.5rem;
+    margin-bottom: 20px;
+    line-height: 1.2;
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+    color: #f1f1f1;
+}
+
+.btn-primary {
+    background-color: var(--laranja);
+    color: #fff;
+    padding: 15px 30px;
+    text-decoration: none;
+    border-radius: 30px;
+    font-weight: 700;
+    font-size: 1.1rem;
+    transition: all 0.3s ease;
+    box-shadow: 0 4px 15px rgba(255, 157, 23, 0.4);
+}
+
+.btn-primary:hover {
+    background-color: var(--laranja-opaco);
+    color: var(--azul-escuro);
+    transform: translateY(-3px);
+}
+
+/* Onda no final do Hero */
+.wave-container {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    overflow: hidden;
+    line-height: 0;
+}
+
+/* Seções Padrão */
+section {
+    padding: 100px 50px;
+}
+
+.about {
+    max-width: 900px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.about h2 {
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+}
+
+.about p {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+    color: #555;
+}
+
+.bg-light {
+    background-color: #f9fbfd;
+}
+
+/* Soluções (Cards) */
+.solutions {
+    text-align: center;
+}
+
+.solutions h2 {
+    font-size: 2.5rem;
+    margin-bottom: 50px;
+}
+
+.cards-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: #fff;
+    padding: 40px 30px;
+    border-radius: 15px;
+    width: 300px;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+    border-bottom: 5px solid var(--laranja);
+    transition: transform 0.4s ease, box-shadow 0.4s ease;
+}
+
+.card:hover {
+    transform: translateY(-15px);
+    box-shadow: 0 20px 40px rgba(27, 61, 119, 0.15);
+}
+
+.card-icon {
+    font-size: 3rem;
+    margin-bottom: 20px;
+}
+
+.card h3 {
+    margin-bottom: 15px;
+    font-size: 1.5rem;
+}
+
+/* Footer */
+footer {
+    background-color: var(--azul-escuro);
+    color: var(--azul-opaco);
+    text-align: center;
+    padding: 20px;
+}
+/* =========================================
+   Seção da Equipe (Dentro de Quem Somos)
+   ========================================= */
+.team-section {
+    margin-top: 60px;
+}
+
+.team-section h3 {
+    font-size: 2rem;
+    margin-bottom: 40px;
+    color: var(--azul-escuro);
+}
+
+.team-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.team-member {
+    width: 160px;
+    text-align: center;
+}
+
+.member-photo {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 15px auto;
+    border-radius: 50%;
+    overflow: hidden;
+    /* Borda azul opaca padrão */
+    border: 4px solid var(--azul-opaco); 
+    box-shadow: 0 8px 20px rgba(0,0,0,0.08);
+    transition: transform 0.4s ease, border-color 0.4s ease;
+    background-color: #eee; /* Fundo cinza caso a foto demore a carregar */
+}
+
+/* Faz a imagem preencher o círculo perfeitamente sem amassar */
+.member-photo img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; 
+}
+
+/* Efeito ao passar o mouse: a foto cresce um pouco e a borda fica laranja */
+.team-member:hover .member-photo {
+    transform: scale(1.08);
+    border-color: var(--laranja);
+}
+
+.team-member h4 {
+    font-family: var(--fonte-texto); /* Usamos a fonte normal para ficar mais limpo */
+    font-size: 1.1rem;
+    color: var(--azul-escuro);
+    margin-bottom: 3px;
+    font-weight: 700;
+}
+
+.team-member p {
+    font-size: 0.85rem;
+    color: #666;
+    font-weight: 600;
+    line-height: 1.3;
+}
+
+/* Classes para Animação JavaScript */
+.fade-in {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.fade-in.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
