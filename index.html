@@ -5,20 +5,16 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>LinkWave | Conexões Inteligentes</title>
     
-    <!-- Importando as Fontes do Google -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
     
-    <!-- Link para o CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <!-- Cabeçalho / Menu -->
     <header class="navbar">
         <div class="logo">
-            <!-- Aqui você pode colocar a imagem da logo futuramente -->
             <img src="img/logo-sem-fundo.png" alt="LinkWave Logo" id="logo"> 
             <h1>Link<span>Wave</span></h1>
         </div>
@@ -28,28 +24,25 @@
                 <li><a href="#quem-somos">Quem Somos</a></li>
                 <li><a href="#solucoes">Soluções</a></li>
             </ul>
-            <button id="theme-toggle" class="theme-btn">
+            <button id="theme-toggle" class="theme-btn" aria-label="Alternar Tema">
                 <span id="theme-icon">🌙</span>
             </button>
         </nav>
     </header>
 
-    <!-- Seção Principal (Hero) -->
     <section id="inicio" class="hero">
         <div class="hero-content fade-in">
             <h2>Conectando ideias, criando ondas de inovação.</h2>
             <p>Transformamos o mundo físico através da inteligência digital. Soluções em IoT, automação e controle para indústrias, cidades e educação.</p>
             <a href="#solucoes" class="btn-primary">Conheça nossas soluções</a>
         </div>
-        <!-- Onda animada em SVG no fundo -->
         <div class="wave-container">
             <svg class="wave" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
-                <path fill="#ffffff" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,170.7C960,160,1056,192,1152,208C1248,224,1344,224,1392,224L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
+                <path style="fill: var(--bg-cor);" fill-opacity="1" d="M0,192L48,197.3C96,203,192,213,288,229.3C384,245,480,267,576,250.7C672,235,768,181,864,170.7C960,160,1056,192,1152,208C1248,224,1344,224,1392,224L1440,224L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path>
             </svg>
         </div>
     </section>
 
-    <!-- Seção Quem Somos -->
     <section id="quem-somos" class="about">
         <div class="about-text fade-in">
             <h2>Quem Somos</h2>
@@ -73,7 +66,7 @@
                         <img src="img/caue-desenho.png" alt="Cauê">
                     </div>
                     <h4>Cauê</h4>
-                    <p>SM - Scrum Master </p>
+                    <p>SM - Scrum Master</p>
                 </div>
 
                 <div class="team-member fade-in">
@@ -81,7 +74,7 @@
                         <img src="img/joao-desenho.png" alt="João">
                     </div>
                     <h4>João</h4>
-                    <p>Banco de dados</p>
+                    <p>Banco de Dados</p>
                 </div>
 
                 <div class="team-member fade-in">
@@ -89,7 +82,7 @@
                         <img src="img/evelyn-desenho.png" alt="Evelyn Escanavaque">
                     </div>
                     <h4>Evelyn</h4>
-                    <p>Front-End Developer </p>
+                    <p>Front-End Developer</p>
                 </div>
 
                 <div class="team-member fade-in">
@@ -104,25 +97,24 @@
         </div>
     </section>
 
-    <!-- Seção Nossas Soluções (Os 3 projetos) -->
     <section id="solucoes" class="solutions bg-light">
         <h2 class="fade-in">Nossas Soluções</h2>
         <div class="cards-container">
             
             <div class="card fade-in">
-                <div class="card-icon">🔒</div>
+                <div class="card-icon floating">🔒</div>
                 <h3>LockMachine</h3>
                 <p>Sistema de bloqueio de segurança via RFID para máquinas industriais. Garante que apenas operadores treinados acessem equipamentos de risco.</p>
             </div>
 
-            <div class="card fade-in">
-                <div class="card-icon">♻️</div>
+            <div class="card fade-in" style="transition-delay: 0.1s;">
+                <div class="card-icon floating" style="animation-delay: 0.2s;">♻️</div>
                 <h3>EcoSmart</h3>
                 <p>Monitoramento inteligente por IoT para lixeiras de coleta seletiva. Otimiza a logística urbana e permite denúncias ambientais via app.</p>
             </div>
 
-            <div class="card fade-in">
-                <div class="card-icon">🗄️</div>
+            <div class="card fade-in" style="transition-delay: 0.2s;">
+                <div class="card-icon floating" style="animation-delay: 0.4s;">🗄️</div>
                 <h3>Smart Locker</h3>
                 <p>Armário automatizado para controle de inventário. Rastreabilidade total sobre retiradas e devoluções de ferramentas em laboratórios.</p>
             </div>
@@ -130,12 +122,10 @@
         </div>
     </section>
 
-    <!-- Rodapé -->
     <footer>
         <p>&copy; 2026 LinkWave Solutions. TCC SENAI.</p>
     </footer>
 
-    <!-- Link para o JavaScript -->
     <script src="script.js"></script>
 </body>
 </html>
